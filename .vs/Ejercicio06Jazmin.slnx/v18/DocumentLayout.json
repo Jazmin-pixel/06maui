@@ -1,0 +1,88 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\aliss\\Desktop\\Docentes\\Prof.Arci\\Practica_07\\Ejercicio06Jazmin\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{47740683-7C20-8A6E-49ED-E20ED2A14F04}|Ejercicio06Jazmin\\Ejercicio06Jazmin.csproj|c:\\users\\aliss\\desktop\\docentes\\prof.arci\\practica_07\\ejercicio06jazmin\\ejercicio06jazmin\\paginadosflyout.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{47740683-7C20-8A6E-49ED-E20ED2A14F04}|Ejercicio06Jazmin\\Ejercicio06Jazmin.csproj|solutionrelative:ejercicio06jazmin\\paginadosflyout.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{47740683-7C20-8A6E-49ED-E20ED2A14F04}|Ejercicio06Jazmin\\Ejercicio06Jazmin.csproj|c:\\users\\aliss\\desktop\\docentes\\prof.arci\\practica_07\\ejercicio06jazmin\\ejercicio06jazmin\\paginadosflyout.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{47740683-7C20-8A6E-49ED-E20ED2A14F04}|Ejercicio06Jazmin\\Ejercicio06Jazmin.csproj|solutionrelative:ejercicio06jazmin\\paginadosflyout.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{47740683-7C20-8A6E-49ED-E20ED2A14F04}|Ejercicio06Jazmin\\Ejercicio06Jazmin.csproj|c:\\users\\aliss\\desktop\\docentes\\prof.arci\\practica_07\\ejercicio06jazmin\\ejercicio06jazmin\\paginauno.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{47740683-7C20-8A6E-49ED-E20ED2A14F04}|Ejercicio06Jazmin\\Ejercicio06Jazmin.csproj|solutionrelative:ejercicio06jazmin\\paginauno.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{47740683-7C20-8A6E-49ED-E20ED2A14F04}|Ejercicio06Jazmin\\Ejercicio06Jazmin.csproj|c:\\users\\aliss\\desktop\\docentes\\prof.arci\\practica_07\\ejercicio06jazmin\\ejercicio06jazmin\\app.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{47740683-7C20-8A6E-49ED-E20ED2A14F04}|Ejercicio06Jazmin\\Ejercicio06Jazmin.csproj|solutionrelative:ejercicio06jazmin\\app.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "PaginaDosFlyout.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\aliss\\Desktop\\Docentes\\Prof.Arci\\Practica_07\\Ejercicio06Jazmin\\Ejercicio06Jazmin\\PaginaDosFlyout.xaml.cs",
+              "RelativeDocumentMoniker": "Ejercicio06Jazmin\\PaginaDosFlyout.xaml.cs",
+              "ToolTip": "C:\\Users\\aliss\\Desktop\\Docentes\\Prof.Arci\\Practica_07\\Ejercicio06Jazmin\\Ejercicio06Jazmin\\PaginaDosFlyout.xaml.cs",
+              "RelativeToolTip": "Ejercicio06Jazmin\\PaginaDosFlyout.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-24T15:51:07.702Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "App.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\aliss\\Desktop\\Docentes\\Prof.Arci\\Practica_07\\Ejercicio06Jazmin\\Ejercicio06Jazmin\\App.xaml.cs",
+              "RelativeDocumentMoniker": "Ejercicio06Jazmin\\App.xaml.cs",
+              "ToolTip": "C:\\Users\\aliss\\Desktop\\Docentes\\Prof.Arci\\Practica_07\\Ejercicio06Jazmin\\Ejercicio06Jazmin\\App.xaml.cs",
+              "RelativeToolTip": "Ejercicio06Jazmin\\App.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-23T23:29:22.021Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "PaginaDosFlyout.xaml",
+              "DocumentMoniker": "C:\\Users\\aliss\\Desktop\\Docentes\\Prof.Arci\\Practica_07\\Ejercicio06Jazmin\\Ejercicio06Jazmin\\PaginaDosFlyout.xaml",
+              "RelativeDocumentMoniker": "Ejercicio06Jazmin\\PaginaDosFlyout.xaml",
+              "ToolTip": "C:\\Users\\aliss\\Desktop\\Docentes\\Prof.Arci\\Practica_07\\Ejercicio06Jazmin\\Ejercicio06Jazmin\\PaginaDosFlyout.xaml",
+              "RelativeToolTip": "Ejercicio06Jazmin\\PaginaDosFlyout.xaml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-06-23T23:28:47.639Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "PaginaUno.xaml",
+              "DocumentMoniker": "C:\\Users\\aliss\\Desktop\\Docentes\\Prof.Arci\\Practica_07\\Ejercicio06Jazmin\\Ejercicio06Jazmin\\PaginaUno.xaml",
+              "RelativeDocumentMoniker": "Ejercicio06Jazmin\\PaginaUno.xaml",
+              "ToolTip": "C:\\Users\\aliss\\Desktop\\Docentes\\Prof.Arci\\Practica_07\\Ejercicio06Jazmin\\Ejercicio06Jazmin\\PaginaUno.xaml",
+              "RelativeToolTip": "Ejercicio06Jazmin\\PaginaUno.xaml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-06-23T23:27:31.418Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
